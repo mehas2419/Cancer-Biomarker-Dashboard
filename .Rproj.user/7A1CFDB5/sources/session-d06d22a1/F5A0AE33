@@ -1,0 +1,27 @@
+{
+    "id": "F5A0AE33",
+    "path": "/home/meha/Cancer_Biomarker_Dashboard/biomarker_data.csv",
+    "project_path": "biomarker_data.csv",
+    "type": "text",
+    "hash": "474710219",
+    "contents": "",
+    "dirty": false,
+    "created": 1779433754038.0,
+    "source_on_save": false,
+    "relative_order": 1,
+    "properties": {
+        "tempName": "Untitled1",
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "8,16",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1779433788,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1779433788113,
+    "read_only": false,
+    "read_only_alternatives": []
+}

@@ -1,0 +1,9 @@
+Patient_ID,Cancer_Type,Gene,Expression_Level
+P1,Breast,BRCA1,8.5
+P2,Lung,EGFR,7.2
+P3,Colon,KRAS,5.9
+P4,Breast,TP53,9.1
+P5,Lung,EGFR,6.8
+P6,Colon,KRAS,4.5
+P7,Breast,BRCA1,8.9
+P8,Lung,TP53,7.5
